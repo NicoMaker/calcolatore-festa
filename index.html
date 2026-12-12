@@ -1,65 +1,79 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#6d4aff">
-<title>Calcolatore Festa</title>
-<link rel="stylesheet" href="css/style.css">
-<script>
-  /* applica subito il tema salvato, per evitare il lampo bianco */
-  try { var t = localStorage.getItem('festa-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
-</script>
-</head>
-<body>
-<div class="app">
-  <aside class="side">
-    <div class="logo">
-      <span class="logo-mark">🎉</span>
-      <div><strong>Calcolatore</strong><span>Festa</span></div>
-    </div>
-    <nav class="nav" id="tabs" role="tablist" aria-label="Sezioni"></nav>
-    <p class="side-foot"><span id="saveState" class="savestate">Salvato</span><br>I dati restano salvati su questo dispositivo. Usa <b>Esporta</b> per un backup.</p>
-  </aside>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#6d4aff" />
+    <title>Calcolatore Festa</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      /* applica subito il tema salvato, per evitare il lampo bianco */
+      try {
+        var t = localStorage.getItem("festa-theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="side">
+        <div class="logo">
+          <span class="logo-mark">🎉</span>
+          <div><strong>Calcolatore</strong><span>Festa</span></div>
+        </div>
+        <nav class="nav" id="tabs" role="tablist" aria-label="Sezioni"></nav>
+        <p class="side-foot">
+          <span id="saveState" class="savestate">Salvato</span><br />I dati
+          restano salvati su questo dispositivo. Usa <b>Esporta</b> per un
+          backup.
+        </p>
+      </aside>
 
-  <div class="content">
-    <header class="topbar">
-      <div class="title">
-        <h1 id="appTitle">Calcolatore Festa</h1>
-        <p id="appSub" class="sub"></p>
+      <div class="content">
+        <header class="topbar">
+          <div class="title">
+            <h1 id="appTitle">Calcolatore Festa</h1>
+            <p id="appSub" class="sub"></p>
+          </div>
+          <div id="statbar" class="statbar" aria-live="polite"></div>
+          <div id="toolbar" class="actions"></div>
+        </header>
+
+        <div
+          id="catbar"
+          class="catbar"
+          aria-label="Categorie incluse nel calcolo"
+        ></div>
+
+        <main>
+          <section id="tab-settings" class="panel" role="tabpanel"></section>
+          <section id="tab-menu" class="panel" role="tabpanel"></section>
+          <section id="tab-summary" class="panel" role="tabpanel"></section>
+          <section id="tab-charts" class="panel" role="tabpanel"></section>
+          <section id="tab-shopping" class="panel" role="tabpanel"></section>
+          <section id="tab-pizza" class="panel" role="tabpanel"></section>
+        </main>
       </div>
-      <div id="statbar" class="statbar" aria-live="polite"></div>
-      <div id="toolbar" class="actions"></div>
-    </header>
+    </div>
 
-    <div id="catbar" class="catbar" aria-label="Categorie incluse nel calcolo"></div>
-
-    <main>
-      <section id="tab-settings" class="panel" role="tabpanel"></section>
-      <section id="tab-menu" class="panel" role="tabpanel"></section>
-      <section id="tab-summary" class="panel" role="tabpanel"></section>
-      <section id="tab-charts" class="panel" role="tabpanel"></section>
-      <section id="tab-shopping" class="panel" role="tabpanel"></section>
-      <section id="tab-pizza" class="panel" role="tabpanel"></section>
-    </main>
-  </div>
-</div>
-
-<!-- Script classici (nessun server necessario: basta aprire index.html) -->
-<script src="js/utils.js"></script>
-<script src="js/store.js"></script>
-<script src="js/catalog.js"></script>
-<script src="js/calc.js"></script>
-<script src="js/app.js"></script>
-<script src="js/components/statbar.js"></script>
-<script src="js/components/toolbar.js"></script>
-<script src="js/components/catbar.js"></script>
-<script src="js/components/settings.js"></script>
-<script src="js/components/menu.js"></script>
-<script src="js/components/summary.js"></script>
-<script src="js/components/charts.js"></script>
-<script src="js/components/shopping.js"></script>
-<script src="js/components/pizza.js"></script>
-<script src="js/main.js"></script>
-</body>
+    <!-- Script classici (nessun server necessario: basta aprire index.html) -->
+    <script src="js/utils.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/calc.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/components/statbar.js"></script>
+    <script src="js/components/toolbar.js"></script>
+    <script src="js/components/catbar.js"></script>
+    <script src="js/components/settings.js"></script>
+    <script src="js/components/menu.js"></script>
+    <script src="js/components/summary.js"></script>
+    <script src="js/components/charts.js"></script>
+    <script src="js/components/shopping.js"></script>
+    <script src="js/components/pizza.js"></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>
